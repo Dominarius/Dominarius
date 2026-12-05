@@ -1,5 +1,3 @@
-# Sergio Gold
-
 ### Software Founder & Product Architect
 
 I focus on transforming original ideas into functional software products, designing integrated digital ecosystems, and leading long-term technology development.
