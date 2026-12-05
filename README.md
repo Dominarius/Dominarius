@@ -1,4 +1,4 @@
-I focus on transforming original ideas into functional software products, designing integrated digital ecosystems, and leading long-term technology development.
+I am a technology entrepreneur, independent software founder, and strategic thinker with a passion for innovation, creative problem-solving, and building meaningful digital products. I focus on transforming original ideas into functional software products, designing integrated digital ecosystems, and leading long-term technology development.
 
 ## Areas of Focus
 
